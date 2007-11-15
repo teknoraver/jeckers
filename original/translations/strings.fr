@@ -1,0 +1,33 @@
+About…|A propos…
+Available devices|Périphériques disponibles
+Back|Retour
+Bad response from server: |Mauvaise réponse du serveur
+Bluetooth error|Erreur bluettoth
+Can't connect|Ne peut se connecter
+Can't use bluetooth|Impossible d'utiliser le bluetooth
+Change language|Changer la langue
+Current: Black|Actuel: noir
+Current: Server|Actuel: serveur
+Current: White|Actuel: blanc
+«Difficult|«Difficile
+Easy»|Facile»
+Game start|Démarrer le jeu
+End game|Fin du jeu
+Black player won!|Le joueur noir gagne!
+White player won!|Le joueur blanc gagne!
+can't find a needed image file|Ne peut trouver le fichier
+Exit|Sortie
+You are the black player|Vous êtes le joueur noir
+You are the white player|Vous êtes le joueur blanc
+Got an error: |Une erreur a été rencontrée: 
+«Medium»|«Moyen»
+MultiPlayer|Multi-joueur
+Search completed|Recherche terminée
+Searching other devices|Recherche d'autres périphériques
+Select Language|Choix de la langue
+Select level:|Choix du niveau
+Select mode:|Choix du mode:
+Select player:|Choix du joueur
+SinglePlayer|Un seul joueur
+Stop|Arrêt
+Waiting…|En attente…
