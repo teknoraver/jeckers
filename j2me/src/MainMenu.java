@@ -46,6 +46,7 @@ public final class MainMenu extends Canvas implements CommandListener {
 	static final boolean unusedFlag = GameCanvas.unusedFlag;
 
 	private MainMenu() {
+		DeviceEffects.getInstance().setFullScreen(this);
 		selection = 0;
 		menuItems = new String[]{
 			Translations.translate("SinglePlayer"),

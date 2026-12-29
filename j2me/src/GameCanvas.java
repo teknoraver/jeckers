@@ -57,6 +57,7 @@ class GameCanvas extends Canvas implements CommandListener {
 	}
 
 	GameCanvas(int blackPlayerType, int whitePlayerType) {
+		DeviceEffects.getInstance().setFullScreen(this);
 		if (whitePlayerType == 1 && blackPlayerType != 1) {
 			viewDirection = -1;
 			viewOrigin = 7;
@@ -248,6 +249,7 @@ class GameCanvas extends Canvas implements CommandListener {
 
 					Square toCopy = to;
 					to.setPiece(Square.getPiece(Square.board, toCopy) << 1);
+					DeviceEffects.getInstance().vibrate(Jeckers.getDisplay(), 333);
 				}
 
 				Square captured = to;
@@ -262,6 +264,8 @@ class GameCanvas extends Canvas implements CommandListener {
 					Square landing = to;
 					if (Square.canCapture(Square.board, landing))
 						players[currentTeam + 1].capturingPiece = to;
+
+					DeviceEffects.getInstance().flashBacklight(Jeckers.getDisplay(), 333);
 				}
 
 				selected = cursor = previousCursor = null;
