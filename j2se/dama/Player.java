@@ -16,10 +16,10 @@ public class Player implements ActionListener {
 	protected Square capturingPiece;
 
 	public Player(int team) {
-		if (this.team <= 1 && this.team >= -1)
+		if (team <= 1 && team >= -1)
 			this.team = team;
 		else
-			throw new IllegalArgumentException(this.team + "is not a valid team");
+			throw new IllegalArgumentException(team + " is not a valid team");
 	}
 
 	// $VF: renamed from: a () boolean
