@@ -6,6 +6,12 @@ I lost the sources many years ago. In 2026 I recovered them by decompiling the s
 binaries, found on old hard disks. This repository is kept as a memento, it's not an
 actively developed game.
 
+<p align="center">
+  <img src="original/screenshots/dama.jpg" alt="Dama, the desktop version, at the start of a game" width="315">
+  &nbsp;&nbsp;
+  <img src="original/screenshots/jeckers.png" alt="Jeckers, the phone version, with a selected piece and its possible moves" width="258">
+</p>
+
 There are two versions:
 
 - **Dama** (`j2se/`): the desktop version, written in Swing. "Dama" is Italian for checkers.
@@ -51,7 +57,7 @@ never on an emulator or on a real phone.
 
 | Directory | Content |
 |---|---|
-| `original/` | The binaries and translations, as they were found |
+| `original/` | The binaries, translations and screenshots, as they were found |
 | `j2se/` | Desktop sources and images |
 | `j2me/` | Phone sources, images and translations |
 
