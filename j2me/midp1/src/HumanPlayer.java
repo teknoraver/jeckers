@@ -73,7 +73,8 @@ final class HumanPlayer extends Player {
 		Stack destinations = new Stack();
 		Square squareCopy = square;
 		if (Square.getPiece(Square.board, squareCopy) != 8) {
-			for (int rowOffset = -(distance = mustCapture ? 2 : 1); rowOffset <= distance; rowOffset += distance << 1)
+			int distance = mustCapture ? 2 : 1;
+			for (int rowOffset = -distance; rowOffset <= distance; rowOffset += distance << 1)
 				for (int columnOffset = -distance; columnOffset <= distance; columnOffset += distance << 1)
 					if (isMoveAllowed(square, new Square(square.row + rowOffset, square.column + columnOffset)))
 						destinations.push(new Square(square.row + rowOffset, square.column + columnOffset));

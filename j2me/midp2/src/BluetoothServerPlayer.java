@@ -58,6 +58,8 @@ final class BluetoothServerPlayer extends Player implements Runnable {
 			while (running) {
 				byte[] buffer = new byte[80];
 
+				int length;
+				byte readByte;
 				for (length = 0; length < 80 && (readByte = (byte)in.read()) != 10 && readByte != -1; length++)
 					buffer[length] = readByte;
 
@@ -111,10 +113,10 @@ final class BluetoothServerPlayer extends Player implements Runnable {
 							&& buffer[10] == 44
 							&& buffer[11] >= 48
 							&& buffer[11] < 56) {
+							Square[] move = new Square[]{new Square(buffer[5] - 48, buffer[7] - 48), new Square(buffer[9] - 48, buffer[11] - 48)};
 							boolean validMove;
 							label115: {
 								label114: {
-									move = new Square[]{new Square(buffer[5] - 48, buffer[7] - 48), new Square(buffer[9] - 48, buffer[11] - 48)};
 									Square firstSquare = move[0];
 									Square to = move[1];
 									Square from = firstSquare;

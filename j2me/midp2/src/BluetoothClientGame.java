@@ -187,7 +187,7 @@ final class BluetoothClientGame extends GameCanvas implements Runnable, Discover
 	}
 
 	// $VF: renamed from: d () boolean
-	private boolean connect() {
+	private boolean connect() throws IOException {
 		deviceList.setCommandListener(this);
 		deviceList.setTicker(new Ticker(Translations.translate("Searching other devices")));
 		Jeckers.getDisplay().setCurrent(deviceList);

@@ -77,10 +77,10 @@ public final class CpuPlayer extends Player implements Runnable {
 					BoardState nextState = new BoardState(searcher, state);
 					Square[] candidate = (Square[])moves.elementAt(index);
 					searcher.applyMove(nextState, candidate[0], candidate[1]);
-					chosen = searcher.minimax(nextState, searcher.searchDepth);
-					if (chosen >= bestScore) {
-						if (chosen > bestScore) {
-							bestScore = (int)chosen;
+					int score = searcher.minimax(nextState, searcher.searchDepth);
+					if (score >= bestScore) {
+						if (score > bestScore) {
+							bestScore = score;
 							bestMoves = new Vector();
 						}
 
